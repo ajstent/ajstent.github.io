@@ -17,7 +17,8 @@ Dr. Amanda Stent:
 
 ## Curriculum Vitae / Resume
 
-* [CV](files/stentcv.pdf)
+* [Executive CV](files/Amanda_Stent_Executive_CV.pdf)
+* [Academic CV](files/stentcv.pdf)
 * [Resume](files/Amanda_Stent_Resume.pdf)
 
 ## Select Media
