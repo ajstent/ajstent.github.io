@@ -1,7 +1,7 @@
 ---
 layout: default
-title: AI Executive · Enterprise AI Strategy · Agentic AI · Research to Production 
 ---
+title: AI Executive · Enterprise AI Strategy · Agentic AI · Research to Production 
 
 * TOC
 {:toc}
