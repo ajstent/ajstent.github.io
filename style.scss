@@ -166,16 +166,19 @@ img {
 .site-avatar {
   float: left;
   width: 140px;
-  height: 140px;
+  height: auto;
   margin-right: 15px;
 
   @include mobile {
     float: none;
     display: block;
-    margin: 0 auto;
+    margin: 0 auto 140px;
   }
 
   img {
+    display: block;
+    width: 100%;
+    height: auto;
     border-radius: 5px;
   }
 }
