@@ -6,7 +6,7 @@
 name: Amanda Stent
 
 # Short bio or description (displayed in the header)
-description: AI Executive · Enterprise AI Strategy · Agentic AI · Research to Production
+description: AI Executive · Enterprise AI Strategy
 
 # URL of your avatar or profile pic (you could use your GitHub profile pic)
 avatar: https://ajstent.github.io/images/Amanda.jpg
@@ -22,7 +22,6 @@ footer-links:
   facebook:
   flickr:
   rss: # just type anything here for a working RSS icon
-  twitter: astent
   linkedin: amandastent
   
 # Your website URL (e.g. http://ajstent.github.io)
