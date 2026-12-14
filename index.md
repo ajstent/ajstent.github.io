@@ -18,7 +18,6 @@ They have written or co-written more than 100 papers and are a co-inventor on mo
 
 * [Executive CV](files/Amanda_Stent_Executive_CV.pdf)
 * [Academic CV](files/stentcv.pdf)
-* [Resume](files/Amanda_Stent_Resume.pdf)
 
 ## Select Media
 
